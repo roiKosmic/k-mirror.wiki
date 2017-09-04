@@ -1,4 +1,5 @@
 This module is written in Java. It recognizes Hand gesture and is able to post json to third party application.
+Source code is in k-mirror/hand-recognition folder
 
 # Hand recognition
 
