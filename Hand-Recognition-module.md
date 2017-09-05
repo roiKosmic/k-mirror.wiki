@@ -103,6 +103,12 @@ If the event is filtered it will be ignored.
   > data : {"xorigin": xvalue,"yorigin": yvalue}
  
 * HAND_ORIGIN_UPDATED
+  > This event is triggered when an Hand absolute origin has been set but the hand is now fixed at another position. The absolute origin thus needs to be updated
+ 
+  > data part of the json string gives the new absolute origin coordinates
+  
+  > data : {"xorigin": xvalue,"yorigin": yvalue}
+
 * FALSE_POSITIVE
    > This event is triggered when the application decides not to select any objects as an Hand
 
