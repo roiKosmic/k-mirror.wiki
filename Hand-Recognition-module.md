@@ -100,7 +100,8 @@ If the event is filtered it will be ignored.
  
   > data part of the json string gives the absolute origin coordinates
   
-  > data : {"xorigin":<xvalue>,"yorigin": <yvalue>} 
+  > data : {"xorigin": xvalue,"yorigin": yvalue}
+ 
 * HAND_ORIGIN_UPDATED
 * FALSE_POSITIVE
    > This event is triggered when the application decides not to select any objects as an Hand
