@@ -1,5 +1,5 @@
 This module is written in Java. It recognizes Hand gesture and is able to post json to third party application.
-Source code is in k-mirror/hand-recognition folder
+Source code is in k-mirror/hand-recognition folder. The opencv library 3.2  with the opencv jar is mandatory, the json-simple 1.1.1 libary is also mandatory.
 
 ## Hand recognition mecanism
 
@@ -24,12 +24,13 @@ This origin is updated once the hand stop moving.
 
 ## Following the hand
 
-Once hand has been recognized, the application uses a buffer where hand origin coordinate are stored.
+Once hand has been recognized and the absolute origin found, the application uses a buffer where hand origin coordinate and hand height are stored.
 
-## Stopping hand move ricognition
+## Stopping hand move recognition
 
 ## The basic move detection states and flows
 
+First Detection -> Start tracker timer -> Absolute Origin definition
 ## The click move
 
 ## Json structure
