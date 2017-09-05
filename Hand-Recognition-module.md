@@ -67,13 +67,34 @@ The click move is detected when the user close the hand. When hand is detected, 
 If both condition are met, the click event is triggered.
 The height variation must be higher than HAND_CLICK_THRESHOLD pixels and the hand is considered static if the last frame hand x position is not above HAND_CLICK_X_MOVE_LIMITS pixel from the absolute origin.
  
-## Json structure
+## Events definition
+### Json Structure
 When an event is triggered, a json string is generated.
-    {
-      "event": <eventName>,
-      "time" : <currentTime in millisecond>,
-      "data" : [<varies on event type]
-     }
+```javascript
+        {
+         "event": <eventName>,
+         "time" : <currentTime in millisecond>,
+         "data" : [<varies on event type]
+        }
+```
+### Supported Event
+* HAND_DETECTED
+  > This event is triggered when the application has detected an Hand
+  > data part of the json will give reason of detection
+  > reason : Hand first detection | Hand back before tracker timer expired | 
+* HAND_NOT_DETECTED
+  > This event is triggered when hand was detected but it left.
+  > data part of the json string will give more inforamtion
+  > reason : Hand left and tracker timer expired | Hand left before tracker timer has started
+* HAND_ORIGIN_SET
+* HAND_ORIGIN_UPDATED
+* FALSE_POSITIVE
+   > This event is triggered when the application decides not to select any objects as an Hand
+   > data part of the json string will give the explanation of the decision
+   > reason : Hand object too close to face
+* MOVE
+* MOVE_CANCEL
+* HAND_CLICK
 
 ## Tuning hand recognition and move detection
 
