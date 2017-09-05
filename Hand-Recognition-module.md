@@ -1,5 +1,8 @@
 This module is written in Java. It recognizes Hand gesture and is able to post json to third party application.
 Source code is in k-mirror/hand-recognition folder. The opencv library 3.2  with the opencv jar is mandatory, the json-simple 1.1.1 libary is also mandatory.
+## Credits
+My code is inspired by various hand recognition code found on github:
+* https://github.com/jujojujo2003/OpenCVHandGuesture
 
 ## Hand recognition mecanism
 
