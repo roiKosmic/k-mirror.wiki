@@ -68,6 +68,12 @@ If both condition are met, the click event is triggered.
 The height variation must be higher than HAND_CLICK_THRESHOLD pixels and the hand is considered static if the last frame hand x position is not above HAND_CLICK_X_MOVE_LIMITS pixel from the absolute origin.
  
 ## Json structure
+When an event is triggered, a json string is generated.
+    {
+      "event": <eventName>,
+      "time" : <currentTime in millisecond>,
+      "data" : [<varies on event type]
+     }
 
 ## Tuning hand recognition and move detection
 
