@@ -8,6 +8,7 @@ My code is inspired by various hand recognition code found on github:
 And various articles:
 * http://www.pyimagesearch.com/2014/08/18/skin-detection-step-step-example-using-python-opencv/
 * http://www.pyimagesearch.com/2015/09/14/ball-tracking-with-opencv/
+* https://s-ln.in/2013/04/18/hand-tracking-and-gesture-detection-opencv/
 
 ## Hand recognition mecanism
 
