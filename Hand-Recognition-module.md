@@ -31,9 +31,14 @@ The move Buffer is then analysed by a thread every MOVE_DETECTION_INTERVAL. It w
 Once processed and move age is higher than the MOVE_AGE_DELETE value (millisecond), the move is removed from the move buffer.
 
 ## Stopping hand move recognition
-
+If the hand is not detected for HAND_REMOVE_TIMER millisecond, hand position buffer is flushed.
 
 ## The basic move detection states and flows
+The following schematic sum up the flows application uses to follow the hand and detect moves.
+It basically holds on two main timers:
+* Hand Tracking Timer
+* Hand End Tracking Timer
+
 
 First Detection -> Start tracker timer -> Absolute Origin definition
 ## The click move
