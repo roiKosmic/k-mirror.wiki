@@ -80,18 +80,27 @@ When an event is triggered, a json string is generated.
 ### Supported Event
 * HAND_DETECTED
   > This event is triggered when the application has detected an Hand
+
   > data part of the json will give reason of detection
+
   > reason : Hand first detection | Hand back before tracker timer expired | 
+
 * HAND_NOT_DETECTED
   > This event is triggered when hand was detected but it left.
+
   > data part of the json string will give more inforamtion
+
   > reason : Hand left and tracker timer expired | Hand left before tracker timer has started
+
 * HAND_ORIGIN_SET
 * HAND_ORIGIN_UPDATED
 * FALSE_POSITIVE
    > This event is triggered when the application decides not to select any objects as an Hand
+
    > data part of the json string will give the explanation of the decision
+
    > reason : Hand object too close to face
+
 * MOVE
 * MOVE_CANCEL
 * HAND_CLICK
