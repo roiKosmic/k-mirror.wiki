@@ -37,7 +37,13 @@ If the hand is not detected for HAND_REMOVE_TIMER millisecond, hand position buf
 The following schematic sum up the flows application uses to follow the hand and detect moves.
 It basically holds on two main timers:
 * Hand Tracking Timer
+** Started once Hand is first detected and absolute origin set.
+** Run tasks every HAND_TRACKING_INTERVAL millisecond
+** Stopped when hand is not detected for HAND_REMOVE_TIMER millisecond
 * Hand End Tracking Timer
+** Started when no Hand are detected and tracking in progress (ie Hand Tracking Timer started)
+** Run tasks once
+** Stopped if Hand detected during the HAND_REMOVE_TIMER intervall
 
 ![Flow](https://github.com/roiKosmic/k-mirror/blob/master/wiki/flow.png)
 
