@@ -63,7 +63,10 @@ It basically holds on two main timers:
 
 
 ## The click move
-
+The click move is detected when the user close the hand. When hand is detected, the height is stored in the hand position buffer. Between two position, the application checked if the hand height minimized and if the hand is static.
+If both condition are met, the click event is triggered.
+The height variation must be higher than HAND_CLICK_THRESHOLD pixels and the hand is considered static if the last frame hand x position is not above HAND_CLICK_X_MOVE_LIMITS pixel from the absolute origin.
+ 
 ## Json structure
 
 ## Tuning hand recognition and move detection
