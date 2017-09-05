@@ -77,6 +77,9 @@ When an event is triggered, a json string is generated.
          "data" : [<varies on event type]
         }
 ```
+If the event is not filtered and a API_URL is defined, the json string will be posted to the given URL.
+If the event is filtered it will be ignored.
+
 ### Supported Event
 * HAND_DETECTED
   > This event is triggered when the application has detected an Hand
