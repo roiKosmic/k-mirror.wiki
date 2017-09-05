@@ -117,8 +117,23 @@ If the event is filtered it will be ignored.
    > reason : Hand object too close to face
 
 * MOVE
+   > This event is triggered when a move has been found
+
+   > data part of the json string gives information about the move direction
+
+   > "data" : {"yMove": null | "UP" | "DOWN", "xMove": null | "LEFT" | "RIGHT", "angle" : radian_value }
+
 * MOVE_CANCEL
+  > This event is triggered when a move has been detected but application does not have enough information to take a decision about move direction. The move is then flush from the move buffer.
+
+  > data part of the json string gives information about the decision
+
+  > reason : "Too short to decide"
+
 * HAND_CLICK
+  > This event is triggered when the hand height changes, the application treats it as a Click event
+ 
+  > "data":{"reason":"height change"}
 
 ## Tuning hand recognition and move detection
 
