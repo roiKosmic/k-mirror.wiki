@@ -74,7 +74,7 @@ When an event is triggered, a json string is generated.
         {
          "event": <eventName>,
          "time" : <currentTime in millisecond>,
-         "data" : [<varies on event type]
+         "data" : <varies on event type>
         }
 ```
 If the event is not filtered and a API_URL is defined, the json string will be posted to the given URL.
@@ -84,23 +84,28 @@ If the event is filtered it will be ignored.
 * HAND_DETECTED
   > This event is triggered when the application has detected an Hand
 
-  > data part of the json will give reason of detection
+  > data part of the json gives reason of detection
 
   > reason : Hand first detection | Hand back before tracker timer expired | 
 
 * HAND_NOT_DETECTED
   > This event is triggered when hand was detected but it left.
 
-  > data part of the json string will give more inforamtion
+  > data part of the json string gives more information
 
   > reason : Hand left and tracker timer expired | Hand left before tracker timer has started
 
 * HAND_ORIGIN_SET
+  > This event is triggered when hand has first be detected and the absolute origin calculated
+ 
+  > data part of the json string gives the absolute origin coordinates
+  
+  > data : {"xorigin":<xvalue>,"yorigin": <yvalue>} 
 * HAND_ORIGIN_UPDATED
 * FALSE_POSITIVE
    > This event is triggered when the application decides not to select any objects as an Hand
 
-   > data part of the json string will give the explanation of the decision
+   > data part of the json string gives the explanation of the decision
 
    > reason : Hand object too close to face
 
