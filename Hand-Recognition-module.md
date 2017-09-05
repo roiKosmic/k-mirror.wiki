@@ -3,6 +3,11 @@ Source code is in k-mirror/hand-recognition folder. The opencv library 3.2  with
 ## Credits
 My code is inspired by various hand recognition code found on github:
 * https://github.com/jujojujo2003/OpenCVHandGuesture
+* https://github.com/zeruniverse/Gesture_Recognition
+
+And various articles:
+* http://www.pyimagesearch.com/2014/08/18/skin-detection-step-step-example-using-python-opencv/
+* http://www.pyimagesearch.com/2015/09/14/ball-tracking-with-opencv/
 
 ## Hand recognition mecanism
 
