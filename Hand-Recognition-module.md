@@ -53,11 +53,11 @@ It basically holds on two main timers:
   >Stopped when hand is not detected for HAND_REMOVE_TIMER millisecond
 
 * Hand End Tracking Timer
->Started when no Hand are detected and tracking in progress (ie Hand Tracking Timer started)
+  >Started when no Hand are detected and tracking in progress (ie Hand Tracking Timer started)
 
->Run tasks once
+  >Run tasks once
 
->Stopped if Hand detected during the HAND_REMOVE_TIMER intervall
+  >Stopped if Hand detected during the HAND_REMOVE_TIMER intervall
 
 ![Flow](https://github.com/roiKosmic/k-mirror/blob/master/wiki/flow.png)
 
