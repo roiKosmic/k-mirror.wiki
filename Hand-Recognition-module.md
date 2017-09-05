@@ -39,8 +39,9 @@ It basically holds on two main timers:
 * Hand Tracking Timer
 * Hand End Tracking Timer
 
+![Flow](https://github.com/roiKosmic/k-mirror/blob/master/wiki/flow.png)
 
-First Detection -> Start tracker timer -> Absolute Origin definition
+
 ## The click move
 
 ## Json structure
