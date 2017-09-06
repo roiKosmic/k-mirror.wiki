@@ -15,7 +15,7 @@ And various articles:
 The programm uses the well know opencv library to locate the hand. It mainly use the background removal technic to isolate the hand.
 1. Calculate the background with builtin opencv feature.
 1. Find the face with builtin opencv face detection
-1. Calculate skin color average and build a skin mask
+1. Thanks to the detected face, calculate skin color average and build a skin mask
 1. Apply skin mask to isolate all skin colored parts found in the picture
 1. Remove the background
 1. Remove the face
