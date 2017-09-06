@@ -144,6 +144,9 @@ Thanks to the config.properties file, the application can be tuned:
 CAPTURE_WIDTH=200
 CAPTURE_HEIGHT=200
 
+#HAARCASCADE FILE 
+HAARCASCADE_FILE=/usr/local/share/OpenCV/haarcascades/haarcascade_frontalface_alt.xml
+
 #How many point to add in the move buffer
 MOVE_BUFFER=10
 
