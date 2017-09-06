@@ -28,13 +28,13 @@ Then you only have some skinny color part including the Hand to follow.
 Then you have your Hand !
 
 ## Starting the move recognition
-Once hand is detected, the application calculate hand origin coordinates. It will uses this origin to decide wether or not the hand is moving around any direction.
+Once hand is detected, the application calculate hand origin coordinates. It will uses this origin to decide wether or not the hand is moving around any direction. This origin is called Hand absolute origin.
 This origin is updated once the hand stop moving.
 
 ## Following the hand
 
 Once hand has been recognized and the absolute origin found, the application uses a buffer where hand position coordinates and hand height are stored.
-This buffer is analysed and if a move is detected (ie the Hand is moving away from its absolute origin), all hand coordinates until the hand is back to the absolute origin area are copied to a new buffer, called the move Buffer. Each move is timestamp and marked as unprocessed.
+This buffer is analysed and if a move is detected (ie the Hand is moving away from its absolute origin area and back to it), all hand coordinates until the hand is back to the absolute origin area are copied to a new buffer, called the move Buffer. Each move is timestamp and marked as unprocessed.
 
 The move Buffer is then analysed by a thread every MOVE_DETECTION_INTERVAL. It will decide if the Hand goes UP/DOWN/LEFT/RIGHT/UP-LEFT/UP-RIGHT/DOWN-LEFT/DOWN-RIGHT, move will be marked as processed and move event triggered.
 Once processed and move age is higher than the MOVE_AGE_DELETE value (millisecond), the move is removed from the move buffer.
